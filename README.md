@@ -26,6 +26,13 @@ U2Net_SOD/
 └── requirements.txt
 ```
 
+## 数据与权重（未随仓库上传）
+为控制体积，`data/`（数据集 465MB）与 `checkpoints/`（训练权重 7GB）**未纳入 Git**，需自行准备：
+
+- **数据集 DUTS**：官方下载 http://saliencydetection.net/duts/ ，解压后按上面目录结构放入 `data/DUTS-TR/` 与 `data/test/`。
+- **训练权重**：运行下方“训练”命令自行训练生成于 `checkpoints/`；或用官方预训练权重 `u2net.pth`（见官方仓库 https://github.com/xuebinqin/U-2-Net ），放入 `code/saved_models/u2net/`。
+- 复现的定量结果见 `records/metrics_DUTS-TE.txt` 与 `records/对照表_DUTS-TE.md`。
+
 ## 环境
 conda 环境 `unet1`：Python 3.13 / PyTorch 2.12.0+cu126 / CUDA 12.6。
 Python 路径：`C:\Users\auuaatft\anaconda3\envs\unet1\python.exe`
