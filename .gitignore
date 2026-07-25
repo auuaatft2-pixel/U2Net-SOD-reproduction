@@ -1,0 +1,31 @@
+# ===== 大文件：模型权重与检查点（切勿提交，单文件超GitHub 100MB上限）=====
+checkpoints/
+*.pth
+*.ckpt
+*.pt
+code/saved_models/
+
+# ===== 数据集（公开数据，体积大，见 README 下载说明）=====
+data/
+code/test_data/
+code/test_results/
+
+# ===== TensorBoard 事件文件 =====
+logs/tb/
+**/events.out.tfevents.*
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ===== 系统/编辑器 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ===== 官方仓库自带的演示图/GIF（与本复现无关，节省体积）=====
+code/figures/

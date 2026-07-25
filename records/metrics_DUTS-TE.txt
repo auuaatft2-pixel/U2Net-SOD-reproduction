@@ -1,0 +1,8 @@
+Dataset: DUTS-TE  Model: u2net_itr78000_loss0.606.pth
+maxF: 0.7498
+meanF: 0.6957
+wFm: 0.6380
+S: 0.8055
+maxE: 0.8552
+meanE: 0.8037
+MAE: 0.0840
